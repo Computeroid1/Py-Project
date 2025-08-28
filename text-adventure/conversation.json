@@ -1,0 +1,48 @@
+{
+    "start": [
+        "Hello!",
+        "How are you doing?",
+        {"choices": ["Good", "Not great"], "branches": ["good_path", "not_path"]}
+    ],
+    "good_path": [
+        "That's good to hear",
+        "I'm John",
+        "What is your name?",
+        {"choices": ["Dave", "Anne"], "branches": ["Dave_path", "Anne_path"]}
+    ],
+    "Dave_path": [
+        "Nice to meet you Dave.",
+        "Do you like Computers?",
+        {"choices": ["Yes", "No"], "branches": ["comp_yes", "comp_no"]}
+    ],
+    "Anne_yes": [
+        "Nice to meet you Anne.",
+        "Do you like Computers?",
+        {"choices": ["Yes", "No"], "branches": ["comp_yes", "comp_no"]}
+    ],
+    "comp-yes": [
+        "Me too!",
+        "Let's go do some coding.",
+        {"goto": "end"}
+    ],
+    "comp-no": [
+        "Oh, well it was nice meeting you",
+        "Bye-bye",
+        {"goto": "end"}
+    ],
+    "not_path": [
+        "Oh, that's bad",
+        "Do you like Ice-Cream?",
+        {"choices": ["Yes", "No"], "branches": ["like_yes", "like_no"]}
+    ],
+    "like_yes": [
+        "Good! Let's Go get Ice-Cream.",
+        {"goto": "end"}
+    ],
+    "like_no": [
+        "Oh... Well let us go to the movies then."
+    ],
+    "end": [
+        "The End"
+    ]
+}

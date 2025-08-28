@@ -1,0 +1,28 @@
+{
+    "start": [
+        "Oh hi",
+        "Are you a donkey?",
+        {"choices": ["Yes", "No"], "branches": ["yes_path", "no_path"]}
+    ],
+    "yes_path": [
+        "One of us!",
+        "I'm Winnie",
+        "You're welcome anytime",
+        {"goto": "end"}
+    ],
+    "no_path": [
+        "I see",
+        "Do you like donkeys?",
+        {"choices": ["Yes", "No"], "branches": ["like_yes", "like_no"]}
+    ],
+    "like_yes": [
+        "You're OK",
+        {"goto": "end"}
+    ],
+    "like_no": [
+        "Get out of here"
+    ],
+    "end": [
+        "See you later"
+    ]
+}
